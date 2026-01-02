@@ -8,8 +8,8 @@
 		"ItsMochaTheOtter"
 	],
 	"contact": {
-		"homepage": "https://fabricmc.net/",
-		"sources": "https://github.com/FabricMC/fabric-example-mod"
+        "sources": "https://github.com/Minemaker0430/treasure-bags/",
+        "issues": "https://github.com/Minemaker0430/treasure-bags/issues"
 	},
 	"license": "MIT",
 	"icon": "assets/treasure_bags/icon.png",
