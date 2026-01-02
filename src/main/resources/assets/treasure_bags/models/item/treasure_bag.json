@@ -1,0 +1,7 @@
+{
+  "parent": "item/generated",
+  "textures": {
+    "layer0": "treasure_bags:item/treasure_bag_base",
+	"layer1": "treasure_bags:item/treasure_bag_accent"
+  }
+}
