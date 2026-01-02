@@ -1,4 +1,4 @@
-\# Simple Treasure Bags
+# Simple Treasure Bags
 
 
 
@@ -10,7 +10,7 @@ Inspired by Terraria's Treasure Bags, this mod is intended to be used for modpac
 
 
 
-\## Features:
+## Features:
 
 
 
@@ -22,5 +22,5 @@ Inspired by Terraria's Treasure Bags, this mod is intended to be used for modpac
 
 
 
-You can add/remove entries in the config. Entities in the config will have a custom colored Treasure Bag that they will \*always\* drop upon death (if caused by a player), and Treasure Bags of entities not in the config can still be obtained with commands.
+You can add/remove entries in the config. Entities in the config will have a custom colored Treasure Bag that they will *always* drop upon death (if caused by a player), and Treasure Bags of entities not in the config can still be obtained with commands.
 
